@@ -1,0 +1,12 @@
+[package]
+name = "basic-autopilot"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "basic_autopilot"
+crate-type = ["cdylib"]
+
+[dependencies]
+simengine = "0.2.7"
+serde_json = "1"

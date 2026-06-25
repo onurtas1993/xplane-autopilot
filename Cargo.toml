@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = [
+  "plugins/xplane-health-check",
+  "plugins/xplane-datarefs-reader",
+  "plugins/xplane-datarefs-sender",
+  "plugins/basic-autopilot"
+]
